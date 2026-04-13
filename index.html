@@ -1,7 +1,1117 @@
-<h1>欢迎来到我的小站</h1>
-<p>这是我的第一个视频作品：</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>海洋微生物学教研室 - 线上课程网站</p>
+<p><script src="https://image.uc.cn/s/uae/g/3n/mos-production/0915/3.4.17.js"></script><script src="https://image.uc.cn/s/uae/g/3n/mos-production/fontawesome-free-7.1.0-web/js/all.min.js"></script> 
 
-<iframe src="//player.bilibili.com/player.html?aid=584832653&bvid=BV1zz4y1y7R2&cid=243916180&p=1" 
-        scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" 
-        width="100%" height="500">
-</iframe>
+
+
+
+
+
+
+
+
+<style>
+        /* 自定义滚动条和动画 */
+        html {
+            scroll-behavior: smooth;
+        }
+        .shadow-lg-hover:hover {
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+        /* 为卡片内部文字区域启用 flex-grow */
+        .card-text-area {
+            flex-grow: 1;
+        }
+        /* 播放区域自定义样式 */
+        .video-play-area {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+        }
+        /* 时间轴自定义样式 (BEM命名法) */
+        .timeline {
+            position: relative;
+            padding-left: 2rem;
+            max-width: 768px;
+            margin: 0 auto;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background-color: #3b82f6;
+            border-radius: 2px;
+        }
+        .timeline__item {
+            position: relative;
+            margin-bottom: 2.5rem;
+            padding-left: 2rem;
+        }
+        .timeline__item::before {
+            content: '';
+            position: absolute;
+            left: -10px;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #3b82f6;
+            border: 4px solid #ffffff;
+            box-shadow: 0 0 0 2px #3b82f6;
+        }
+        .timeline__item--highlight::before {
+            background-color: #10b981;
+            border-color: #ffffff;
+            box-shadow: 0 0 0 2px #10b981;
+        }
+        .timeline__item-content {
+            background-color: #f8fafc;
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            border-left: 4px solid #3b82f6;
+        }
+        .timeline__item--highlight .timeline__item-content {
+            border-left-color: #10b981;
+            background-color: #f0fdf4;
+        }
+
+       #team .grid > div {
+    cursor: pointer;
+}
+    </style>
+
+
+
+
+
+
+
+
+
+
+
+
+ <script>
+!(function(j,a,g){j.__itrace_conf = {bid: 'kt40h0wl-koyh4af8',rel: '', uid: 'd9da4282-9195-4d41-b6b5-f45e812fd025' ,  spa: true, plugins:['jserror','interface','perf','resource','flow','blank']};var b = a.createElement("script");var d = a.getElementsByTagName("script")[0];b.type = "text/javascript";b.crossorigin = true;b.async = true;b.onload = function(){j.__itrace && j.__itrace.setReady()};d.parentNode.insertBefore(b,d);b.src = g})(window, document, "https://g.alicdn.com/woodpeckerx/itrace-next/itrace.iife.js")
+</script></p>
+<header class="bg-gradient-to-r from-blue-900 to-blue-800 text-white shadow-lg sticky top-0 z-50">
+<div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+<div class="flex items-center space-x-3 mb-4 md:mb-0"><i class="fas fa-microscope text-3xl text-blue-300"></i>
+<div>
+<h1 class="text-2xl md:text-3xl font-bold">海洋微生物学教研室</h1>
+<p class="text-blue-200 text-sm">南方科技大学 · 线上课程中心</p>
+</div>
+</div>
+<nav class="flex flex-wrap justify-center gap-4 md:gap-8">
+<a class="hover:text-blue-300 transition-colors font-medium" href="#courses"><i class="fas fa-play-circle mr-2"></i>课程中心</a> 
+<a class="hover:text-blue-300 transition-colors font-medium" href="#professor"><i class="fas fa-user-graduate mr-2"></i>教授风采</a> 
+<a class="hover:text-blue-300 transition-colors font-medium" href="#team"><i class="fas fa-users mr-2"></i>团队成员</a> 
+</nav>
+</div>
+</header>
+<section class="text-center mb-16 py-12 px-4 rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-100 border border-blue-200">
+<h2 class="text-4xl md:text-5xl font-bold text-blue-900 mb-6">探索海洋微生物的奥秘</h2>
+
+<div class="flex flex-wrap justify-center gap-4"><a class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full shadow-lg transition-all flex items-center" href="#courses"> <i class="fas fa-play mr-2"></i> 开始学习 </a> <a class="bg-white hover:bg-gray-100 text-blue-700 font-bold py-3 px-6 rounded-full shadow-lg transition-all border border-blue-300 flex items-center" href="#professor"> <i class="fas fa-chalkboard-teacher mr-2"></i> 认识教授 </a></div>
+</section>
+<section id="courses" class="mb-16 bg-white rounded-2xl shadow-xl p-6 md:p-8">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h2 class="text-3xl font-bold text-blue-900 mb-2 flex items-center"><i class="fas fa-video mr-3 text-blue-600"></i> 线上课程中心</h2>
+
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="filter-btn active bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium transition-all">全部</button> 
+<button class="filter-btn bg-gray-100 text-gray-800 px-4 py-2 rounded-full text-sm font-medium transition-all">实验课程</button>
+<button class="filter-btn bg-gray-100 text-gray-800 px-4 py-2 rounded-full text-sm font-medium transition-all">专家讲座</button>
+</div>
+</div>
+<div id="videoPlayerArea" class="video-play-area rounded-xl p-6 mb-10 text-white">
+<div class="flex flex-col md:flex-row items-center md:items-start">
+<div class="md:w-2/3 mb-6 md:mb-0 md:pr-8">
+<div class="bg-black bg-opacity-40 rounded-lg p-4 mb-4">
+<h3 id="currentVideoTitle" class="text-2xl font-bold mb-2">选择左侧视频开始播放</h3>
+<p id="currentVideoDesc" class="text-blue-200">点击任意课程卡片，此处将显示视频详情与播放器。</p>
+</div>
+<!-- 替换为：真正的视频播放器 -->
+<div class="bg-black rounded-lg overflow-hidden aspect-video"><!-- 这是一个占位符，实际视频由JS控制 --> 
+<video id="realVideoPlayer" class="w-full h-full" controls="controls" width="300" height="150"> 您的浏览器不支持视频标签。请使用 Chrome 或 Edge 浏览器。 </video></div>
+</div>
+<div class="md:w-1/3 bg-white bg-opacity-10 rounded-xl p-4">
+<h4 class="text-lg font-bold mb-4 border-b border-blue-300 pb-2">视频列表</h4>
+<div id="playlist" class="space-y-3 max-h-96 overflow-y-auto"> </div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"> </div>
+
+</section>
+<section id="professor" class="mb-16 bg-gradient-to-b from-amber-50 to-white rounded-2xl shadow-xl p-6 md:p-8">
+<h2 class="text-3xl font-bold text-amber-900 mb-8 flex items-center"><i class="fas fa-user-tie mr-3 text-amber-600"></i> 教授风采 · 张传伦 讲席教授</h2>
+<div class="flex flex-col lg:flex-row gap-8">
+<div class="lg:w-1/3">
+<div class="bg-white rounded-xl shadow-lg p-6 sticky top-24">
+<div class="text-center mb-6">
+
+<img src="https://faculty.sustech.edu.cn/wp-content/uploads/2018/04/2018042811095621-e1524896137697.jpg" alt="张传伦教授" class="w-48 h-48 mx-auto rounded-full object-cover border-4 border-white shadow-lg">
+
+<h3 class="text-2xl font-bold text-gray-900">张传伦 教授</h3>
+<p class="text-amber-700 font-medium">讲席教授</p>
+<p class="text-gray-600 mt-2">博士，海洋微生物学学科带头人</p>
+</div>
+<div class="space-y-4">
+<div class="flex items-start"><i class="fas fa-envelope text-amber-600 mt-1 mr-3"></i>
+<div>
+<p class="font-medium text-gray-700">邮箱</p>
+<p class="text-gray-900">zhangcl@sustech.edu.cn</p>
+</div>
+</div>
+<div class="flex items-start"><i class="fas fa-graduation-cap text-amber-600 mt-1 mr-3"></i>
+<div>
+<p class="font-medium text-gray-700">学位</p>
+<p class="text-gray-900">美国德州农工大学 博士</p>
+</div>
+</div>
+<div class="flex items-start"><i class="fas fa-map-marker-alt text-amber-600 mt-1 mr-3"></i>
+<div>
+<p class="font-medium text-gray-700">工作单位</p>
+<p class="text-gray-900">南方科技大学 海洋科学与工程系</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-2/3">
+<div class="bg-white rounded-xl shadow-lg p-6 mb-6">
+<h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-briefcase mr-2 text-amber-600"></i> 教育与工作经历</h3>
+<div class="timeline">
+<div class="timeline__item">
+<div class="timeline__item-content">
+<p class="font-semibold text-gray-900">美国德州农工大学 1990-1993</p>
+<p class="text-gray-700">博士学位</p>
+</div>
+</div>
+<div class="timeline__item">
+<div class="timeline__item-content">
+<p class="font-semibold text-gray-900">美国橡树岭国家实验室 1994-1998</p>
+<p class="text-gray-700">博士后研究</p>
+</div>
+</div>
+<div class="timeline__item">
+<div class="timeline__item-content">
+<p class="font-semibold text-gray-900">美国密苏里大学，美国佐治亚大学 1998年起</p>
+<p class="text-gray-700">历任助理教授，副教授，终身教授</p>
+</div>
+</div>
+<div class="timeline__item">
+<div class="timeline__item-content">
+<p class="font-semibold text-gray-900">同济大学海洋学院 2008-2016</p>
+<p class="text-gray-700">兼任同济大学海洋学院兼职教授/全职教授</p>
+</div>
+</div>
+<div class="timeline__item timeline__item--highlight">
+<div class="timeline__item-content">
+<p class="font-semibold text-gray-900">南方科技大学 2017年至今</p>
+<p class="text-gray-700">讲席教授</p>
+<p class="text-sm text-gray-600 mt-1">现任</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+<div class="bg-white rounded-xl shadow-lg p-6">
+<h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-search mr-2 text-amber-600"></i> 研究方向</h3>
+<ul class="space-y-3">
+	<li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> <span class="text-gray-700">古菌生态</span></li>
+	<li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> <span class="text-gray-700">海洋生态环境</span></li>
+	<li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> <span class="text-gray-700">无人机加载平台的海洋环境监测</span></li>
+	<li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> <span class="text-gray-700">生物地球化学</span></li>
+</ul>
+</div>
+<div class="bg-white rounded-xl shadow-lg p-6">
+<h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-trophy mr-2 text-amber-600"></i> 学术成就</h3>
+<ul class="space-y-3">
+	<li class="flex items-start"><i class="fas fa-file-alt text-blue-500 mt-1 mr-2"></i>
+<div><span class="font-medium text-gray-700">发表论文</span>
+<p class="text-gray-700">200余篇，Google Scholar引用次数超过14000次</p>
+</div>
+</li>
+	<li class="flex items-start"><i class="fas fa-chart-line text-blue-500 mt-1 mr-2"></i>
+<div><span class="font-medium text-gray-700">H-index</span>
+<p class="text-gray-700">67</p>
+</div>
+</li>
+	<li class="flex items-start"><i class="fas fa-edit text-blue-500 mt-1 mr-2"></i>
+<div><span class="font-medium text-gray-700">期刊任职</span>
+<p class="text-gray-700">Frontiers in Microbiology主编，《古菌》编委</p>
+</div>
+</li>
+	<li class="flex items-start"><i class="fas fa-award text-blue-500 mt-1 mr-2"></i>
+<div><span class="font-medium text-gray-700">荣誉</span>
+<p class="text-gray-700">斯坦福全球前2%顶尖科学家 (2020, 2021)</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+<section id="team" class="mb-16 bg-gradient-to-b from-emerald-50 to-white rounded-2xl shadow-xl p-6 md:p-8">
+<h2 class="text-3xl font-bold text-emerald-900 mb-8 flex items-center"><i class="fas fa-users mr-3 text-emerald-600"></i> 教研室团队成员</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"> </div>
+
+</section>
+<footer class="bg-gray-900 text-gray-300 py-12">
+<div class="container mx-auto px-4">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<div class="mb-6 md:mb-0">
+<div class="flex items-center space-x-3 mb-4"><i class="fas fa-microscope text-3xl text-blue-400"></i>
+<h3 class="text-2xl font-bold text-white">海洋微生物学教研室</h3>
+</div>
+<p class="text-gray-400 max-w-md">南方科技大学海洋科学与工程系 · 致力于海洋微生物学教学、科研与人才培养。</p>
+</div>
+<div class="text-center md:text-right">
+<p class="text-gray-400 mb-2">© 海洋微生物学教研室 线上课程网站</p>
+<p class="text-sm text-gray-500 italic max-w-md"></p>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+</div>
+</div>
+</footer>
+<p><script>
+        // 课程数据 - 严格根据参考资料生成
+        const courses = [
+            { 
+  id: 1, 
+  title: "海水样品的分级过滤与样品收集", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310540910.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041015041561.mp4"  
+},
+{ 
+  id: 2, 
+  title: "微生物培养基的配置", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310541121.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014585343.mp4" 
+},
+{ 
+  id: 3, 
+  title: "亚硝酸盐氮的测定", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310541289.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014583377.mp4" 
+},
+{ 
+  id: 4, 
+  title: "微生物富集", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310541435.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014580255.mp4" 
+},
+{ 
+  id: 5, 
+  title: "溶解氧（DO）的测定-碘量法", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310541576.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014572412.mp4" 
+},
+{ 
+  id: 6, 
+  title: "滤膜DNA提取", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310541771.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014570923.mp4" 
+},
+{ 
+  id: 7, 
+  title: "海水中可溶性磷酸盐的测定", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310541830.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014565080.mp4" 
+},
+{ 
+  id: 8, 
+  title: "微生物分离纯化", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310542041.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041222274988.mp4" 
+},
+{ 
+  id: 9, 
+  title: "海水微生物与病毒荧光显微计数", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310542162.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014530944.mp4" 
+},
+{ 
+  id: 10, 
+  title: "古菌荧光定量PCR", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310542397.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014525763.mp4"
+},
+{ 
+  id: 11, 
+  title: "大体积液体培养实验与生长曲线测定", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310542426.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014524967.mp4"  
+},
+{ 
+  id: 12, 
+  title: "沉积物微生物的分离", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310542544.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014523871.mp4"
+},
+{ 
+  id: 13, 
+  title: "DNA扩增(PCR)及琼脂糖凝胶电泳", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310542785.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014522673.mp4"
+},
+{ 
+  id: 14, 
+  title: "Bligh &amp; Dyer（BD）法提取沉积物样品的脂类", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310542870.png",
+  category: "experiment", 
+  lecturer: "郭静 张传伦", 
+  duration: "", 
+  desc: "实验操作演示", 
+  videoSrc: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041014505087.mp4"
+},
+{ 
+  id: 15, 
+  title: "UN Ocean Decade Endorsed Seminar 1(Cut 1)", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310542994.png",
+  category: "lecture", 
+  lecturer: "Timothy Lenton & Chuanlun Zhang", 
+  duration: "", 
+  desc: "Tipping positive change to avoid climate tipping points", 
+  videoSrc: "https://once.xmu.edu.cn/virtual_attach_file.vsb?afc=iol7DYnzW2M4MfUsz7bnRCsnNL8nzLZ4L7CaMm6VM7-iUml0gihFp2hmCIa0LSyPnkyPLSybnl-DnzTfLmMfolLiLN-iM7-iolQkLRA2Uz6FLRlbUN78nlQFoRWkMRWfM1bxvRUeo4OepDbmQShXptQ0g47YL4U0MRLbM1bw62b8c&oid=1802925545&tid=1234&nid=4396&e=.mp4"
+},
+{ 
+  id: 16, 
+  title: "UN Ocean Decade Endorsed Seminar 1(Cut 2)", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310542994.png",
+  category: "lecture", 
+  lecturer: "Timothy Lenton & Chuanlun Zhang", 
+  duration: "", 
+  desc: "Tipping positive change to avoid climate tipping points", 
+  videoSrc: "https://once.xmu.edu.cn/virtual_attach_file.vsb?afc=ioRLD4UmlsUzlZMsm7PL4L8nzMfUNlZ4L7CiUNCsUmCbMlU0gihFp2hmCIa0LSy4USh2U1yaU8UZLzNZnRMRMlnVUm-ZnRrRUm74nzGaU4fFL7QRolV2MNrFM49PMl-iL1bxvRUeo4OepDbmQShXptQ0g47YL4U0MRLbM1bw62b8c&oid=1802925545&tid=1234&nid=4396&e=.mp4"
+},
+{ 
+  id: 17, 
+  title: "UN Ocean Decade Endorsed Seminar 2(Cut 1)", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310543153.png",
+  category: "lecture", 
+  lecturer: "Philip Wallace Boyd & Chuanlun Zhang", 
+  duration: "", 
+  desc: "Using enhanced Biogeochemical ARGO floats to explore the mechanisms that make up the Biological Carbon Pump", 
+  videoSrc: "https://once.xmu.edu.cn/virtual_attach_file.vsb?afc=iMzMD2U8n2M8r7nsz7PLmrVMlnfL4UZbL7linRG4UNCZM7C0gihFp2hmCIa0MkyiMYyZLYhfMNUbnNWknmT2oR67M77Dol7YL4QVLRf2oznFnRC8o7MRnRrFM4TVL4lan1bxvRUeo4OepDbmQShXptQ0g47YL4U0MRUaM1bw62b8c&oid=1802925545&tid=1234&nid=4406&e=.mp4"
+},
+{ 
+  id: 18, 
+  title: "UN Ocean Decade Endorsed Seminar 2(Cut 2)", 
+  cover: "https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310543153.png",
+  category: "lecture", 
+  lecturer: "Philip Wallace Boyd & Chuanlun Zhang", 
+  duration: "", 
+  desc: "Using enhanced Biogeochemical ARGO floats to explore the mechanisms that make up the Biological Carbon Pump", 
+  videoSrc: "https://once.xmu.edu.cn/virtual_attach_file.vsb?afc=iU4lDsMzQVMRVVos7LDnmLbUzW2M7lZYLNr2MRLDL49ZLNU0gihFp2hmCIa0LYyaU1hfLkhfMmNsnRCZMRLYnzW2nm-DL47Znzr7L7L4M8nFMm7PM4CYU4TFo7-ZUzNDn1bxvRUeo4OepDbmQShXptQ0g47YL4U0MRUaM1bw62b8c&oid=1802925545&tid=1234&nid=4406&e=.mp4"
+}
+           
+        ];
+
+        // 团队成员数据 - 严格根据参考资料生成
+        const teamMembers = [
+            { name: "张传伦", age: 60, title: "讲席教授", field: "海洋微生物学", role: "教研室负责人", tag: "教学研究" ,
+              photo:"https://faculty.sustech.edu.cn/wp-content/uploads/2018/04/2018042811095621-e1524896137697.jpg",
+              profileUrl: "https://www.sustech.edu.cn/zh/faculties/zhangchuanlun.html"},
+            { name: "曾芝瑞", age: 39, title: "副教授", field: "海洋微生物学", role: "极端环境生命过程野外实习", tag: "教学研究" ,
+              photo:"https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310151662.png",
+              profileUrl: "https://www.sustech.edu.cn/zh/faculties/cengzhirui.html"},
+            { name: "范陆", age: 39, title: "助理教授", field: "海洋微生物学", role: "海洋科学趣谈", tag: "教学研究", 
+              photo:"https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310151329.png",
+              profileUrl: "https://www.sustech.edu.cn/zh/faculties/fanlu.html"},
+            { name: "侯圣伟", age: 37, title: "助理教授", field: "海洋微生物学", role: "微生物海洋学、Python程序设计基础", tag: "教学研究", 
+              photo:"https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041310151512.jpg" ,
+              profileUrl: "https://www.sustech.edu.cn/zh/faculties/houshengwei.html"},
+            { name: "郭静", age: 32, title: "实验员", field: "海洋生物化学", role: "多门实验课程、海上实习", tag: "教学研究" , 
+              photo:"https://faculty.sustech.edu.cn/wp-content/uploads/2018/04/2018042515403481-e1524642061498.jpg",
+              profileUrl: "" },
+            { name: "程斯宇", age: 33, title: "教育学研究实习员", field: "教育学", role: "教学效果分析", tag: "质量监控", 
+              photo:"https://faculty.sustech.edu.cn/wp-content/uploads/2026/04/2026041314450440.png" ,
+              profileUrl: ""  },
+            { name: "郑峰峰", age: 35, title: "研究副教授", field: "海洋生物地球化学 脂质组学", role: "实验指导", tag: "科研管理" , 
+              photo:"https://faculty.sustech.edu.cn/wp-content/uploads/2018/04/2018042710343663-e1524796511825.jpg" ,
+              profileUrl: "https://aior.sustech.edu.cn/faculty/detail/id/410.html?lang=zh-cn&cid=22"  },
+        ];
+
+        // DOM 元素
+        const coursesGrid = document.querySelector('#courses .grid');
+        const playlistEl = document.getElementById('playlist');
+        const currentVideoTitle = document.getElementById('currentVideoTitle');
+        const currentVideoDesc = document.getElementById('currentVideoDesc');
+        const teamGrid = document.querySelector('#team .grid');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+
+        // 初始化：生成课程卡片和播放列表
+        function initCourses() {
+            coursesGrid.innerHTML = '';
+            playlistEl.innerHTML = '';
+
+            courses.forEach(course => {
+                // 生成主网格卡片
+                const card = document.createElement('div');
+                card.className = `course-card bg-white rounded-xl shadow-lg overflow-hidden transition-all shadow-lg-hover border border-gray-200 flex flex-col ${course.category}`;
+                card.dataset.id = course.id;
+                card.dataset.category = course.category;
+
+                // 类别颜色映射
+                const categoryColors = {
+                    theory: 'bg-blue-100 text-blue-800',
+                    experiment: 'bg-green-100 text-green-800',
+                    technology: 'bg-purple-100 text-purple-800'
+                };
+
+                card.innerHTML = `
+                    
+
+<div class="image-container aspect-ratio: 1 / 1; overflow-hidden bg-gray-100">
+                        <img src="${course.cover}" alt="封面：${course.title}" class="w-full h-full object-cover p-0">
+                    </div>
+
+
+
+
+
+
+
+
+
+
+                    
+
+
+
+<div class="card-text-area p-5 flex flex-col">
+                        
+
+
+
+<div class="flex justify-between items-start mb-2">
+                            
+
+
+<h4 class="text-lg font-bold text-gray-900">${course.title}</h4>
+
+
+
+                            <span class="text-sm font-medium ${categoryColors[course.category] || 'bg-gray-100 text-gray-800'} px-2 py-1 rounded-full">${getCategoryLabel(course.category)}</span>
+                        </div>
+
+
+
+
+
+                        
+
+
+
+
+
+
+<p class="text-gray-600 text-sm mb-4 flex-grow">${course.desc}</p>
+
+
+
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="flex items-center">
+                                <i class="fas fa-user-circle text-blue-500 mr-2"></i>
+                                <span class="text-gray-700 font-medium">${course.lecturer}</span>
+                            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="flex items-center">
+                                <i class="far fa-clock text-gray-500 mr-2"></i>
+                                <span class="text-gray-700">${course.duration}</span>
+                            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                `;
+
+                // 点击卡片设置当前视频
+                card.addEventListener('click', () => setCurrentVideo(course.id));
+                coursesGrid.appendChild(card);
+
+                // 生成播放列表项
+                const playlistItem = document.createElement('div');
+                playlistItem.className = 'playlist-item bg-white bg-opacity-20 hover:bg-opacity-30 rounded-lg p-3 cursor-pointer transition-all';
+                playlistItem.dataset.id = course.id;
+                playlistItem.innerHTML = `
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="flex items-center">
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="w-10 h-10 flex items-center justify-center bg-black bg-opacity-30 rounded-md mr-3">
+                            <i class="fas fa-play text-blue-300"></i>
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div>
+                            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p class="text-sm font-medium text-white truncate">${course.title}</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p class="text-xs text-blue-200">${course.lecturer} · ${course.duration}</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                `;
+                playlistItem.addEventListener('click', () => setCurrentVideo(course.id));
+                playlistEl.appendChild(playlistItem);
+            });
+
+            // 默认设置第一个视频为当前视频
+            if (courses.length > 0) {
+                setCurrentVideo(courses[0].id);
+            }
+        }
+
+        // 设置当前播放视频
+// 设置当前播放视频 (新版：支持真实播放)
+function setCurrentVideo(id) {
+    const course = courses.find(c => c.id === id);
+    if (!course) return;
+
+    currentVideoTitle.textContent = course.title;
+    currentVideoDesc.textContent = course.desc;
+
+    const videoPlayer = document.getElementById('realVideoPlayer');
+    if (!videoPlayer) {
+        console.error('Video element not found');
+        return;
+    }
+
+    // 显示加载中
+    currentVideoTitle.textContent = '⏳ 加载中... ' + course.title;
+
+    // 清空并重建 source
+    videoPlayer.innerHTML = '';
+    const source = document.createElement('source');
+    source.src = course.videoSrc;
+    source.type = 'video/mp4';
+    videoPlayer.appendChild(source);
+    videoPlayer.appendChild(document.createTextNode('您的浏览器不支持 HTML5 视频。'));
+
+    // 加载完成后的处理
+    const onCanPlay = () => {
+        currentVideoTitle.textContent = course.title;
+        // videoPlayer.play().catch(e => {
+        //    console.log('自动播放需用户手势');
+        // });
+        videoPlayer.removeEventListener('canplay', onCanPlay);
+    };
+    videoPlayer.addEventListener('canplay', onCanPlay);
+
+    // 错误处理
+    videoPlayer.onerror = () => {
+        currentVideoTitle.textContent = '❌ 视频加载失败: ' + course.title;
+        console.error('Video error:', videoPlayer.error);
+    };
+
+    videoPlayer.load();
+
+    // 高亮播放列表项
+    document.querySelectorAll('.playlist-item').forEach(item => {
+        item.classList.remove('bg-opacity-40', 'border-l-4', 'border-blue-400');
+        if (parseInt(item.dataset.id) === id) {
+            item.classList.add('bg-opacity-40', 'border-l-4', 'border-blue-400');
+        }
+    });
+}
+
+        // 获取类别标签
+        function getCategoryLabel(category) {
+            const labels = {
+                experiment: '实验课程',
+                lecture: '专家讲座'
+            };
+            return labels[category] || category;
+        }
+
+       
+
+
+        // 初始化团队成员卡片
+function initTeamMembers() {
+    teamGrid.innerHTML = '';
+    teamMembers.forEach(member => {
+        const card = document.createElement('div');
+        card.className = 'bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transition-all shadow-lg-hover hover:-translate-y-1';
+        
+        // 角色标签颜色
+        const tagColors = {
+            '教学研究': 'bg-blue-100 text-blue-800',
+            '质量监控': 'bg-green-100 text-green-800',
+            '科研管理': 'bg-purple-100 text-purple-800'
+        };
+
+        // 生成卡片内容的 HTML 字符串
+        const innerHTML = `
+            <div class="w-24 h-24 rounded-full overflow-hidden mb-4 border-4 border-white shadow-lg mx-auto">
+                <img src="${member.photo}" alt="${member.name}头像" class="w-full h-full object-cover">
+            </div>
+            <h4 class="text-xl font-bold text-gray-900 mb-1">${member.name}</h4>
+            <p class="text-emerald-700 font-medium mb-2">${member.title}</p>
+            <p class="text-gray-600 text-sm mb-3">${member.field}</p>
+            <div class="mb-4">
+                <span class="text-xs font-medium ${tagColors[member.tag]} px-3 py-1 rounded-full">${member.tag}</span>
+            </div>
+            <p class="text-gray-700 text-sm border-t border-gray-100 pt-4 w-full">${member.role}</p>
+        `;
+
+        // 判断是否有真实链接
+        if (member.profileUrl && member.profileUrl.trim() !== '') {
+            // 有链接：用 <a> 包裹，新标签页打开
+            const link = document.createElement('a');
+            link.href = member.profileUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.className = 'block w-full h-full';
+            link.innerHTML = innerHTML;
+            card.appendChild(link);
+        } else {
+            // 无链接：直接填充内容，鼠标样式为默认
+            card.innerHTML = innerHTML;
+            card.style.cursor = 'default'; // 或者不设置，保留箭头
+        }
+
+        teamGrid.appendChild(card);
+    });
+}
+
+        
+// 页面加载完成后初始化
+document.addEventListener('DOMContentLoaded', () => {
+    initCourses();
+    initTeamMembers();
+    
+    // --- 新增：为筛选按钮添加点击事件 ---
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    
+filterButtons.forEach(btn => {
+    btn.addEventListener('click', function() {
+        const btnText = this.textContent.trim();  // 获取按钮文字
+        filterCourses(btnText);                   // 调用筛选函数
+    });
+});
+    // --- 新增代码结束 ---
+});
+
+// 修复 filterCourses 函数（因为按钮文字是中文，需要映射回英文）
+function filterCourses(categoryText) {
+    // 1. 中文 → 英文映射
+    let filterKey = 'all';
+    if (categoryText === '全部') filterKey = 'all';
+    else if (categoryText === '实验课程') filterKey = 'experiment';
+    else if (categoryText === '专家讲座') filterKey = 'lecture';
+
+    // 2. 更新按钮样式
+    const filterButtons = document.querySelectorAll('.filter-btn'); // 确保获取到最新按钮
+    filterButtons.forEach(btn => {
+        btn.classList.remove('active', 'bg-blue-100', 'text-blue-800');
+        btn.classList.add('bg-gray-100', 'text-gray-800');
+        
+        if (btn.textContent.trim() === categoryText) {
+            btn.classList.add('active', 'bg-blue-100', 'text-blue-800');
+            btn.classList.remove('bg-gray-100', 'text-gray-800');
+        }
+    });
+
+    // 3. 筛选课程卡片
+    document.querySelectorAll('.course-card').forEach(card => {
+        if (filterKey === 'all' || card.dataset.category === filterKey) {
+            card.style.display = 'flex';
+        } else {
+            card.style.display = 'none';
+        }
+    });
+
+    // --- 新增：筛选播放列表项 ---
+    document.querySelectorAll('.playlist-item').forEach(item => {
+        const courseId = parseInt(item.dataset.id);
+        const course = courses.find(c => c.id === courseId);
+        if (!course) return;
+        
+        if (filterKey === 'all' || course.category === filterKey) {
+            item.style.display = 'block'; // 或 'flex'，根据原来样式决定
+        } else {
+            item.style.display = 'none';
+        }
+    });
+}
+
+    </script></p>
